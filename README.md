@@ -222,5 +222,8 @@ Invertir en estas tecnologías, junto con una estrategia clara y una adecuada ge
 - McKinsey & Company. (2023). *The State of AI and Digital Transformation*.  
 - PwC. (2024). *Global Digital Transformation Survey*.
 
-## edicion para el paso 11
-edicion del archivo desde local
+
+
+## Edición para el paso 11 del ejercicio
+introducir un cambio en un fichero desde la interfaz de usuario de GitHub
+
