@@ -221,3 +221,6 @@ Invertir en estas tecnologías, junto con una estrategia clara y una adecuada ge
 - Schwab, K. (2016). *The Fourth Industrial Revolution*. World Economic Forum.  
 - McKinsey & Company. (2023). *The State of AI and Digital Transformation*.  
 - PwC. (2024). *Global Digital Transformation Survey*.
+
+## edicion para el paso 11
+edicion del archivo desde local
